@@ -1,0 +1,6 @@
+{
+  "name": "STAR",
+  "description": "STAR is a minimal, fast AI chatbot web application powered by Node.js, Express, and the Google Gemini API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
